@@ -1,6 +1,6 @@
 # OMG Runpod LLM
 
-OhMyGPU의 Runpod 기반 오픈소스 LLM 배포 실습 자료입니다. 영상에서 사용한 명령어와 설정을 그대로 복사할 수 있도록, 각 영상의 자료를 번호가 붙은 폴더로 관리합니다.
+OhMyGPU의 Runpod 기반 오픈소스 LLM 배포·파인튜닝 실습 자료입니다. 영상에서 사용한 명령어와 설정을 그대로 복사할 수 있도록, 각 영상의 자료를 번호가 붙은 폴더로 관리합니다.
 
 > 이 저장소는 OhMyGPU가 운영하는 커뮤니티 튜토리얼입니다. Runpod의 공식 제품 저장소가 아닙니다.
 
@@ -12,6 +12,7 @@ OhMyGPU의 Runpod 기반 오픈소스 LLM 배포 실습 자료입니다. 영상�
 | 02 | [Serverless에서 vLLM 서빙](tutorials/02-vllm-serverless-qwen38-27b/) | Qwen3.8-27B NVFP4 | RTX 5090 × 1 | 2026-10-02 | 영상 준비 중 |
 | 03 | [Qwen3.8 Flash Next NVFP4 운영 한계 측정](tutorials/03-vllm-pod-qwen38-flash-next-b200x2/) | Qwen3.8 Flash Next NVFP4 | B200 × 2 | 2026-08-30 | 영상 준비 중 |
 | 04 | [Network Volume으로 vLLM 콜드스타트 캐시하기](tutorials/04-vllm-serverless-cold-start-cache/) | Qwen3.8-27B FP8 | H100 NVL × 1 | 2026-08-24 | 영상 준비 중 |
+| 05 | [Pod에서 PyTorch로 부산 사투리 LoRA 파인튜닝](tutorials/05-pytorch-lora-pod-qwen3-busan/) | Qwen3-1.7B + LoRA | RTX 4090 × 1 | 2026-11-18 | PyTorch Day Korea 2026 데모 |
 
 ## 바로 시작하기
 

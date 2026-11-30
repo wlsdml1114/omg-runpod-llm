@@ -12,6 +12,9 @@ evidence/
 !tutorials/03-vllm-pod-qwen38-flash-next-b200x2/evidence/validated-run-summary.json
 !tutorials/04-vllm-serverless-cold-start-cache/evidence/
 !tutorials/04-vllm-serverless-cold-start-cache/evidence/observed-comparison.json
+!tutorials/05-pytorch-lora-pod-qwen3-busan/evidence/
+!tutorials/05-pytorch-lora-pod-qwen3-busan/evidence/talk-run-2026-11-18.json
+busan-lora*/
 .cache/
 model/
 models/
